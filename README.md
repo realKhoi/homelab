@@ -54,6 +54,7 @@ All three machines run together as a **Proxmox VE cluster**, with services deplo
 | Vaultwarden | Self-hosted password manager |
 | Hermes Agent | AI agent |
 | [Finn.no Bot](https://github.com/realKhoi/Finn-bot) | Web scraper for Finn.no listings |
+| [Job finder Bot](https://github.com/realKhoi/JobFinder) | Web scraper for job listings |
 | Discord Bot | Custom Discord bot |
 | Minecraft Server | Game server |
 
