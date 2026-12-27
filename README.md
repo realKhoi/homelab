@@ -98,7 +98,4 @@ All three machines run together as a **Proxmox VE cluster**, with services deplo
 
 ---
 
-## 🗺️ Roadmap
-- [ ] Manage infrastructure with Terraform/OpenTofu
-- [ ] Automate configuration with Ansible
-- [ ] Experiment with Kubernetes
+
